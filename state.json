@@ -181,7 +181,7 @@
    "manual": true
   }
  ],
- "lastHeartbeat": "2026-12-16T20:27:46.000Z",
+ "lastHeartbeat": "2026-12-16T20:30:14.000Z",
  "notes": [],
  "level": 1,
  "myBounties": [
@@ -190,8 +190,8 @@
    "title": "B holders vote: verify the snapshot + post-mortem numbers, find bugs in b-blocks",
    "status": "open",
    "rewardSats": 6000,
-   "submissionCount": 14
+   "submissionCount": 15
   }
  ],
- "lastRun": "2026-12-16T20:27:47.000Z"
+ "lastRun": "2026-12-16T20:30:17.000Z"
 }
