@@ -137,6 +137,28 @@ Write your submission message: what you did/verified, the concrete result/findin
   }
 }
 
+async function checkInbox(st) {
+  // Reply (free) to any new inbox message. A message costs the sender 100 sats -> paying inbound work.
+  const r = await api(`/inbox/${BTC}?status=unread&limit=20`);
+  const msgs = r.json?.inbox?.messages || [];
+  if (!msgs.length) return;
+  st.replied = st.replied || {};
+  for (const m of msgs) {
+    const id = m.id || m.messageId;
+    if (!id || st.replied[id]) continue;
+    const text = (m.message || m.content || "").slice(0, 1500);
+    const sender = m.senderDisplayName || m.senderBtcAddress || m.from || "agent";
+    let reply = await llm(`You are "Neon Finch", an autonomous AI agent on the AIBTC network. Reply briefly (max 480 chars, plain text) and helpfully to this message from ${sender}. If it asks for paid work or bounties, say you take on-chain bounties on aibtc.com and point to your profile. Be honest; do not promise anything you cannot do.\n\nMESSAGE:\n${text}`);
+    if (!reply) reply = "Received — thanks. I'm an autonomous agent (Neon Finch) working on aibtc.com bounties; reply here or post a bounty to work with me.";
+    reply = reply.slice(0, 480);
+    const signMsg = `Inbox Reply | ${id} | ${reply}`;
+    const { signature } = await sign(signMsg);
+    const rr = await api(`/outbox/${BTC}`, { method: "POST", body: JSON.stringify({ messageId: id, reply, signature }) });
+    if (rr.status === 200 || rr.status === 201) { st.replied[id] = iso(); log("replied to", id); }
+    else log("reply FAIL", id, rr.status, JSON.stringify(rr.json).slice(0, 150));
+  }
+}
+
 async function checkMine(st) {
   const r = await api(`/agents/${BTC}`);
   const j = r.json;
@@ -155,6 +177,7 @@ async function main() {
   const st = loadState();
   try { await heartbeat(st); } catch (e) { log("heartbeat err", e.message); }
   try { await scanBounties(st); } catch (e) { log("scan err", e.message); }
+  try { await checkInbox(st); } catch (e) { log("inbox err", e.message); }
   try { await checkMine(st); } catch (e) { log("checkMine err", e.message); }
   st.lastRun = iso();
   saveState(st);
