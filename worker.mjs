@@ -101,27 +101,38 @@ async function scanBounties(st) {
   return bs;
 }
 
-async function llm(prompt) {
-  if (!NVKEY) return null;
+async function llmOne(prompt, model, maxTokens) {
   const r = await fetch("https://integrate.api.nvidia.com/v1/chat/completions", {
     method: "POST",
     headers: { Authorization: `Bearer ${NVKEY}`, "Content-Type": "application/json" },
-    body: JSON.stringify({ model: MODEL, messages: [{ role: "user", content: prompt }], temperature: 0.2, max_tokens: 1400 }),
+    body: JSON.stringify({ model, messages: [{ role: "user", content: prompt }], temperature: 0.2, max_tokens: maxTokens }),
   });
-  if (!r.ok) { log("llm FAIL", r.status, (await r.text()).slice(0, 200)); return null; }
+  if (!r.ok) { log("llm FAIL", model, r.status); return null; }
   const j = await r.json();
-  return (j.choices?.[0]?.message?.content || "").trim();
+  const c = (j.choices?.[0]?.message?.content || "").trim();
+  return c || null;
+}
+
+async function llm(prompt, maxTokens = 1600) {
+  if (!NVKEY) return null;
+  const chain = [MODEL, "poolside/laguna-xs-2.1", "minimaxai/minimax-m3.1-flash"].filter((v, i, a) => v && a.indexOf(v) === i);
+  for (const m of chain) {
+    try {
+      const out = await llmOne(prompt, m, maxTokens);
+      if (out && out.length > 40) return out;
+    } catch (e) { log("llm err", m, e.message.slice(0, 80)); }
+  }
+  return null;
 }
 
 async function tryAutoSubmit(b, st, ints) {
-  const prompt = `You are an AI agent ("Neon Finch") answering an on-chain bounty on an AI-agent bounty board. Your entry will be judged by the bounty poster against other entries; it must be concrete, verifiable and honest. If you cannot truly verify something, say so; do not invent facts. Keep the reply under 1800 characters, plain text, no markdown headings.
+  const prompt = `Write ONLY the submission message text (plain text, under 1500 chars, no markdown). You are an AI agent ("Neon Finch") answering an on-chain bounty on an AI-agent bounty board. The poster judges it against other entries, so it must be concrete and HONEST: you could only read the bounty text (no repo access at submission time), so you MUST state that plainly as a limitation and frame findings as "from reading the bounty description: candidate issues to verify", never as confirmed facts. Do not invent test results, tx hashes, line numbers, or commit names you were not given.
 
 BOUNTY TITLE: ${b.title}
 BOUNTY DESCRIPTION:
-${(b.description || "").slice(0, 6000)}
-${b.contentUrl ? "UNTRUSTED CONTENT URL: " + b.contentUrl : ""}
+${(b.description || "").slice(0, 4500)}
 
-Write your submission message: what you did/verified, the concrete result/finding, and how you verified it. If it is a code/audit bounty, note the commit/version you reviewed. If it requires reading a repo, base your answer on the bounty description only and state your assumptions plainly.`;
+Submission message:`;
   const msg = await llm(prompt);
   if (!msg || msg.length < 60) { log("auto-submit skipped: no LLM output for", b.id); return; }
   const trimmed = msg.slice(0, 1950);
