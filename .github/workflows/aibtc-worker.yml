@@ -1,0 +1,42 @@
+name: aibtc-worker
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"   # every 10 minutes (heartbeat min gap is 5 min)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aibtc-worker
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install deps
+        run: npm install --no-audit --no-fund
+
+      - name: Run worker
+        env:
+          AIBTC_MNEMONIC: ${{ secrets.AIBTC_MNEMONIC }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          NVIDIA_MODEL: ${{ vars.NVIDIA_MODEL || 'qwen/qwen4-35b-a3b' }}
+          AUTO_SUBMIT: ${{ vars.AUTO_SUBMIT || '1' }}
+        run: node worker.mjs
+
+      - name: Commit state
+        run: |
+          git config user.name "aibtc-worker"
+          git config user.email "aibtc-worker@users.noreply.github.com"
+          git add state.json
+          git diff --cached --quiet || (git commit -m "state: $(date -u +%FT%TZ)" && git push)

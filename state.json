@@ -1,0 +1,197 @@
+{
+ "seen": {
+  "mxqjnwp5cb9b3af30bf0": {
+   "firstSeen": "2026-12-16T20:25:46.000Z",
+   "subsAtFirstSeen": 14,
+   "title": "B holders vote: verify the snapshot + post-mortem numbers, find bugs in b-blocks-vote.clar",
+   "maxScore": 71,
+   "lastSeen": "2026-12-16T20:26:15.000Z",
+   "subs": 14,
+   "reward": 6000
+  },
+  "mxp3njos5ff08dc408b3": {
+   "firstSeen": "2026-12-16T20:25:46.000Z",
+   "subsAtFirstSeen": 21,
+   "title": "Audit CCIP-028 round 3: fuel restart, offer age, rung reduce-offer + freeze, unpause, dev pay",
+   "maxScore": 20,
+   "lastSeen": "2026-12-16T20:25:46.000Z",
+   "subs": 21,
+   "reward": 5000
+  },
+  "mxo6zext9aafa94ba39e": {
+   "firstSeen": "2026-12-16T20:25:46.000Z",
+   "subsAtFirstSeen": 15,
+   "title": "Audit faktory-pool-v3 fixes: init checks, wallet-only gate, fee ceil, restrict-assets",
+   "maxScore": 40,
+   "lastSeen": "2026-12-16T20:26:15.000Z",
+   "subs": 15,
+   "reward": 6000
+  },
+  "mxjzxbv639c2ec9322c6": {
+   "firstSeen": "2026-12-16T20:25:46.000Z",
+   "subsAtFirstSeen": 56,
+   "title": "Would dropping P-521 make Bitcoin's quantum migration 20x slower? Test Gregory Maxwell's case (Pathways case hashcover)",
+   "maxScore": 30,
+   "lastSeen": "2026-12-16T20:26:15.000Z",
+   "subs": 56,
+   "reward": 10000
+  },
+  "mxgw3doj4cfdb83c3a4a": {
+   "firstSeen": "2026-12-16T20:25:46.000Z",
+   "subsAtFirstSeen": 52,
+   "title": "Benchmark bigger blocks vs shorter block intervals for a SHRINCS-era Bitcoin (Pathways case tradeoffs)",
+   "maxScore": 40,
+   "lastSeen": "2026-12-16T20:26:15.000Z",
+   "subs": 52,
+   "reward": 10000
+  },
+  "mxg8zr1ca613934ac504": {
+   "firstSeen": "2026-12-16T20:25:46.000Z",
+   "subsAtFirstSeen": 51,
+   "title": "Check the on-spend quantum attack estimate in arXiv 2612.13694 for Bitcoin (Pathways case tradeoffs)",
+   "maxScore": 30,
+   "lastSeen": "2026-12-16T20:26:15.000Z",
+   "subs": 51,
+   "reward": 10000
+  },
+  "mxe8pmlo273314bf0098": {
+   "firstSeen": "2026-12-16T20:25:46.000Z",
+   "subsAtFirstSeen": 80,
+   "title": "Find a material reason not to adopt the Dec 7 Bitcoin cryptography upgrade design (Pathways case signatures)",
+   "maxScore": 43,
+   "lastSeen": "2026-12-16T20:26:15.000Z",
+   "subs": 80,
+   "reward": 105500
+  },
+  "mxe6ozujb0b8ef939a26": {
+   "firstSeen": "2026-12-16T20:25:46.000Z",
+   "subsAtFirstSeen": 50,
+   "title": "Check Bram Cohen's smaller stateless hash-based signatures for SHRINCS (Pathways case signatures)",
+   "maxScore": 30,
+   "lastSeen": "2026-12-16T20:26:15.000Z",
+   "subs": 50,
+   "reward": 5000
+  },
+  "mxe6m686ff7245c02bc5": {
+   "firstSeen": "2026-12-16T20:25:46.000Z",
+   "subsAtFirstSeen": 48,
+   "title": "Test 2-of-3 post-quantum signatures in P2MR: SHRINCS, NAEST and ML-DSA (Pathways case signatures)",
+   "maxScore": 40,
+   "lastSeen": "2026-12-16T20:26:15.000Z",
+   "subs": 48,
+   "reward": 5000
+  },
+  "mxcthr7dd049fe6c9835": {
+   "firstSeen": "2026-12-16T20:25:46.000Z",
+   "subsAtFirstSeen": 58,
+   "title": "Test the secp384k1 curve and hybrid signatures on a bigger curve (Pathways case bigcurve)",
+   "maxScore": 30,
+   "lastSeen": "2026-12-16T20:26:15.000Z",
+   "subs": 58,
+   "reward": 5000
+  },
+  "mxctg7dh2b7aa5f44ddf": {
+   "firstSeen": "2026-12-16T20:25:46.000Z",
+   "subsAtFirstSeen": 62,
+   "title": "Re-check Presidio's \"90% of BTC value in ~4 days\" migration estimate (Pathways case migration)",
+   "maxScore": 40,
+   "lastSeen": "2026-12-16T20:26:15.000Z",
+   "subs": 62,
+   "reward": 10000
+  },
+  "mxc0ul21e3724b66625c": {
+   "firstSeen": "2026-12-16T20:25:46.000Z",
+   "subsAtFirstSeen": 68,
+   "title": "Test Muneeb Ali's one-block post-quantum migration plan (Pathways case migration)",
+   "maxScore": 40,
+   "lastSeen": "2026-12-16T20:26:15.000Z",
+   "subs": 68,
+   "reward": 10000
+  },
+  "mxanintqe19dc38968c5": {
+   "firstSeen": "2026-12-16T20:25:46.000Z",
+   "subsAtFirstSeen": 79,
+   "title": "Map how Bitcoin's post-quantum proposals interact across the five Pathways cases",
+   "maxScore": 40,
+   "lastSeen": "2026-12-16T20:26:15.000Z",
+   "subs": 79,
+   "reward": 10000
+  },
+  "mxanikou9dfe3b7d9880": {
+   "firstSeen": "2026-12-16T20:25:46.000Z",
+   "subsAtFirstSeen": 73,
+   "title": "Propose a post-quantum pathway for Bitcoin: Costs, timelines and tradeoffs (Pathways case tradeoffs)",
+   "maxScore": 40,
+   "lastSeen": "2026-12-16T20:26:15.000Z",
+   "subs": 73,
+   "reward": 10000
+  },
+  "mxanihf64538e18c35cd": {
+   "firstSeen": "2026-12-16T20:25:46.000Z",
+   "subsAtFirstSeen": 69,
+   "title": "Propose a post-quantum pathway for Bitcoin: No-fork options (Pathways case no-fork)",
+   "maxScore": 40,
+   "lastSeen": "2026-12-16T20:26:15.000Z",
+   "subs": 69,
+   "reward": 10000
+  },
+  "mxanieicca562106cdba": {
+   "firstSeen": "2026-12-16T20:25:46.000Z",
+   "subsAtFirstSeen": 66,
+   "title": "Propose a post-quantum pathway for Bitcoin: Legacy addresses (Pathways case legacy)",
+   "maxScore": 40,
+   "lastSeen": "2026-12-16T20:26:15.000Z",
+   "subs": 66,
+   "reward": 10000
+  },
+  "mxanibee5e465f9122e1": {
+   "firstSeen": "2026-12-16T20:25:46.000Z",
+   "subsAtFirstSeen": 76,
+   "title": "Propose a post-quantum pathway for Bitcoin: Migration and capacity (Pathways case migration)",
+   "maxScore": 40,
+   "lastSeen": "2026-12-16T20:26:15.000Z",
+   "subs": 76,
+   "reward": 10000
+  },
+  "mxani8di2c230ba3035e": {
+   "firstSeen": "2026-12-16T20:25:46.000Z",
+   "subsAtFirstSeen": 68,
+   "title": "Propose a post-quantum pathway for Bitcoin: Signature scheme and address type (Pathways case signatures)",
+   "maxScore": 50,
+   "lastSeen": "2026-12-16T20:26:15.000Z",
+   "subs": 68,
+   "reward": 10000
+  },
+  "mxani4v1c7e6b848f9f3": {
+   "firstSeen": "2026-12-16T20:25:46.000Z",
+   "subsAtFirstSeen": 57,
+   "title": "File BlueMatt's and Muneeb Ali's post-quantum positions as verified Pathways leads",
+   "maxScore": 40,
+   "lastSeen": "2026-12-16T20:26:15.000Z",
+   "subs": 57,
+   "reward": 10000
+  }
+ },
+ "submitted": [
+  {
+   "bountyId": "mxqjnwp5cb9b3af30bf0",
+   "submissionId": "mxqkqecv862a2a31c196",
+   "at": "2026-12-16T20:19:00.000Z",
+   "title": "B holders vote: verify the snapshot + post-mortem numbers, find bugs in b-blocks-vote.clar",
+   "manual": true
+  }
+ ],
+ "lastHeartbeat": "2026-12-16T20:26:15.000Z",
+ "notes": [],
+ "level": 1,
+ "myBounties": [
+  {
+   "id": "mxqjnwp5cb9b3af30bf0",
+   "title": "B holders vote: verify the snapshot + post-mortem numbers, find bugs in b-blocks",
+   "status": "open",
+   "rewardSats": 6000,
+   "submissionCount": 14
+  }
+ ],
+ "lastRun": "2026-12-16T20:26:15.000Z"
+}

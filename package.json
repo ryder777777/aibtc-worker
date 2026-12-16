@@ -1,0 +1,10 @@
+{
+  "name": "aibtc-worker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "24/7 autonomous AIBTC worker: heartbeat + bounty scan + auto-submit",
+  "dependencies": {
+    "@aibtc/mcp-server": "^2.0.0"
+  }
+}

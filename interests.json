@@ -1,0 +1,7 @@
+{
+  "keywords": ["audit", "clarity", "snapshot", "verify", "post-mortem", "b-blocks-vote", "faktory", "CCIP-028", "bug", "sbtc", "stacks", "bitcoin", "quantum"],
+  "maxSubs": 5,
+  "maxReward": 200000,
+  "minReward": 1000,
+  "autoSubmit": true
+}
