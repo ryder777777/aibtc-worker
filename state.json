@@ -190,7 +190,7 @@
    "manual": true
   }
  ],
- "lastHeartbeat": "2026-12-17T19:17:13.000Z",
+ "lastHeartbeat": "2026-12-17T22:51:13.000Z",
  "notes": [],
  "level": 2,
  "myBounties": [
@@ -199,35 +199,35 @@
    "title": "Audit the FAKFUN reissue: snapshot accounting + re-entry, token, pool-v3 instanc",
    "status": "open",
    "rewardSats": 11000,
-   "submissionCount": 36
+   "submissionCount": 40
   },
   {
    "id": "mxqjnwp5cb9b3af30bf0",
    "title": "B holders vote: verify the snapshot + post-mortem numbers, find bugs in b-blocks",
    "status": "open",
    "rewardSats": 6000,
-   "submissionCount": 43
+   "submissionCount": 45
   },
   {
    "id": "mxc0ul21e3724b66625c",
    "title": "Test Muneeb Ali's one-block post-quantum migration plan (Pathways case migration",
    "status": "open",
    "rewardSats": 10000,
-   "submissionCount": 74
+   "submissionCount": 75
   },
   {
    "id": "mxanintqe19dc38968c5",
    "title": "Map how Bitcoin's post-quantum proposals interact across the five Pathways cases",
    "status": "open",
    "rewardSats": 10000,
-   "submissionCount": 82
+   "submissionCount": 83
   },
   {
    "id": "mxanikou9dfe3b7d9880",
    "title": "Propose a post-quantum pathway for Bitcoin: Costs, timelines and tradeoffs (Path",
    "status": "open",
    "rewardSats": 10000,
-   "submissionCount": 75
+   "submissionCount": 76
   },
   {
    "id": "mxanihf64538e18c35cd",
@@ -258,5 +258,5 @@
    "submissionCount": 70
   }
  ],
- "lastRun": "2026-12-17T19:17:15.000Z"
+ "lastRun": "2026-12-17T22:51:14.000Z"
 }
