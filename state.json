@@ -190,7 +190,7 @@
    "manual": true
   }
  ],
- "lastHeartbeat": "2026-12-17T14:37:08.000Z",
+ "lastHeartbeat": "2026-12-17T19:17:13.000Z",
  "notes": [],
  "level": 2,
  "myBounties": [
@@ -199,14 +199,14 @@
    "title": "Audit the FAKFUN reissue: snapshot accounting + re-entry, token, pool-v3 instanc",
    "status": "open",
    "rewardSats": 11000,
-   "submissionCount": 32
+   "submissionCount": 36
   },
   {
    "id": "mxqjnwp5cb9b3af30bf0",
    "title": "B holders vote: verify the snapshot + post-mortem numbers, find bugs in b-blocks",
    "status": "open",
    "rewardSats": 6000,
-   "submissionCount": 37
+   "submissionCount": 43
   },
   {
    "id": "mxc0ul21e3724b66625c",
@@ -248,7 +248,7 @@
    "title": "Propose a post-quantum pathway for Bitcoin: Migration and capacity (Pathways cas",
    "status": "open",
    "rewardSats": 10000,
-   "submissionCount": 79
+   "submissionCount": 80
   },
   {
    "id": "mxani8di2c230ba3035e",
@@ -258,5 +258,5 @@
    "submissionCount": 70
   }
  ],
- "lastRun": "2026-12-17T14:37:09.000Z"
+ "lastRun": "2026-12-17T19:17:15.000Z"
 }
