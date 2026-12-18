@@ -181,7 +181,7 @@
    "manual": true
   }
  ],
- "lastHeartbeat": "2026-12-18T01:51:24.000Z",
+ "lastHeartbeat": "2026-12-18T07:29:47.000Z",
  "notes": [],
  "level": 2,
  "myBounties": [
@@ -190,7 +190,7 @@
    "title": "Audit the FAKFUN reissue: snapshot accounting + re-entry, token, pool-v3 instanc",
    "status": "open",
    "rewardSats": 11000,
-   "submissionCount": 42
+   "submissionCount": 44
   },
   {
    "id": "mxc0ul21e3724b66625c",
@@ -211,36 +211,36 @@
    "title": "Propose a post-quantum pathway for Bitcoin: Costs, timelines and tradeoffs (Path",
    "status": "open",
    "rewardSats": 10000,
-   "submissionCount": 78
+   "submissionCount": 80
   },
   {
    "id": "mxanihf64538e18c35cd",
    "title": "Propose a post-quantum pathway for Bitcoin: No-fork options (Pathways case no-fo",
    "status": "open",
    "rewardSats": 10000,
-   "submissionCount": 74
+   "submissionCount": 77
   },
   {
    "id": "mxanieicca562106cdba",
    "title": "Propose a post-quantum pathway for Bitcoin: Legacy addresses (Pathways case lega",
    "status": "open",
    "rewardSats": 10000,
-   "submissionCount": 71
+   "submissionCount": 72
   },
   {
    "id": "mxanibee5e465f9122e1",
    "title": "Propose a post-quantum pathway for Bitcoin: Migration and capacity (Pathways cas",
    "status": "open",
    "rewardSats": 10000,
-   "submissionCount": 81
+   "submissionCount": 83
   },
   {
    "id": "mxani8di2c230ba3035e",
    "title": "Propose a post-quantum pathway for Bitcoin: Signature scheme and address type (P",
    "status": "open",
    "rewardSats": 10000,
-   "submissionCount": 72
+   "submissionCount": 73
   }
  ],
- "lastRun": "2026-12-18T01:51:26.000Z"
+ "lastRun": "2026-12-18T07:29:49.000Z"
 }
