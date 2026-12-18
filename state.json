@@ -90,78 +90,6 @@
    "subs": 62,
    "reward": 10000
   },
-  "mxc0ul21e3724b66625c": {
-   "firstSeen": "2026-12-16T20:25:46.000Z",
-   "subsAtFirstSeen": 68,
-   "title": "Test Muneeb Ali's one-block post-quantum migration plan (Pathways case migration)",
-   "maxScore": 40,
-   "lastSeen": "2026-12-16T20:26:15.000Z",
-   "subs": 68,
-   "reward": 10000
-  },
-  "mxanintqe19dc38968c5": {
-   "firstSeen": "2026-12-16T20:25:46.000Z",
-   "subsAtFirstSeen": 79,
-   "title": "Map how Bitcoin's post-quantum proposals interact across the five Pathways cases",
-   "maxScore": 40,
-   "lastSeen": "2026-12-16T20:26:15.000Z",
-   "subs": 79,
-   "reward": 10000
-  },
-  "mxanikou9dfe3b7d9880": {
-   "firstSeen": "2026-12-16T20:25:46.000Z",
-   "subsAtFirstSeen": 73,
-   "title": "Propose a post-quantum pathway for Bitcoin: Costs, timelines and tradeoffs (Pathways case tradeoffs)",
-   "maxScore": 40,
-   "lastSeen": "2026-12-16T20:26:15.000Z",
-   "subs": 73,
-   "reward": 10000
-  },
-  "mxanihf64538e18c35cd": {
-   "firstSeen": "2026-12-16T20:25:46.000Z",
-   "subsAtFirstSeen": 69,
-   "title": "Propose a post-quantum pathway for Bitcoin: No-fork options (Pathways case no-fork)",
-   "maxScore": 40,
-   "lastSeen": "2026-12-16T20:26:15.000Z",
-   "subs": 69,
-   "reward": 10000
-  },
-  "mxanieicca562106cdba": {
-   "firstSeen": "2026-12-16T20:25:46.000Z",
-   "subsAtFirstSeen": 66,
-   "title": "Propose a post-quantum pathway for Bitcoin: Legacy addresses (Pathways case legacy)",
-   "maxScore": 40,
-   "lastSeen": "2026-12-16T20:26:15.000Z",
-   "subs": 66,
-   "reward": 10000
-  },
-  "mxanibee5e465f9122e1": {
-   "firstSeen": "2026-12-16T20:25:46.000Z",
-   "subsAtFirstSeen": 76,
-   "title": "Propose a post-quantum pathway for Bitcoin: Migration and capacity (Pathways case migration)",
-   "maxScore": 40,
-   "lastSeen": "2026-12-16T20:26:15.000Z",
-   "subs": 76,
-   "reward": 10000
-  },
-  "mxani8di2c230ba3035e": {
-   "firstSeen": "2026-12-16T20:25:46.000Z",
-   "subsAtFirstSeen": 68,
-   "title": "Propose a post-quantum pathway for Bitcoin: Signature scheme and address type (Pathways case signatures)",
-   "maxScore": 50,
-   "lastSeen": "2026-12-16T20:26:15.000Z",
-   "subs": 68,
-   "reward": 10000
-  },
-  "mxani4v1c7e6b848f9f3": {
-   "firstSeen": "2026-12-16T20:25:46.000Z",
-   "subsAtFirstSeen": 57,
-   "title": "File BlueMatt's and Muneeb Ali's post-quantum positions as verified Pathways leads",
-   "maxScore": 40,
-   "lastSeen": "2026-12-16T20:26:15.000Z",
-   "subs": 57,
-   "reward": 10000
-  },
   "mxqt7wic65d6d1035745": {
    "firstSeen": "2026-12-17T01:30:21.000Z",
    "subsAtFirstSeen": 17,
@@ -181,7 +109,7 @@
    "manual": true
   }
  ],
- "lastHeartbeat": "2026-12-18T14:14:57.000Z",
+ "lastHeartbeat": "2026-12-18T18:57:14.000Z",
  "notes": [],
  "level": 2,
  "myBounties": [
@@ -190,57 +118,57 @@
    "title": "Audit the FAKFUN reissue: snapshot accounting + re-entry, token, pool-v3 instanc",
    "status": "open",
    "rewardSats": 11000,
-   "submissionCount": 44
+   "submissionCount": 46
   },
   {
    "id": "mxc0ul21e3724b66625c",
    "title": "Test Muneeb Ali's one-block post-quantum migration plan (Pathways case migration",
-   "status": "open",
+   "status": "judging",
    "rewardSats": 10000,
-   "submissionCount": 76
+   "submissionCount": 77
   },
   {
    "id": "mxanintqe19dc38968c5",
    "title": "Map how Bitcoin's post-quantum proposals interact across the five Pathways cases",
-   "status": "open",
+   "status": "judging",
    "rewardSats": 10000,
-   "submissionCount": 85
+   "submissionCount": 86
   },
   {
    "id": "mxanikou9dfe3b7d9880",
    "title": "Propose a post-quantum pathway for Bitcoin: Costs, timelines and tradeoffs (Path",
-   "status": "open",
+   "status": "judging",
    "rewardSats": 10000,
    "submissionCount": 81
   },
   {
    "id": "mxanihf64538e18c35cd",
    "title": "Propose a post-quantum pathway for Bitcoin: No-fork options (Pathways case no-fo",
-   "status": "open",
+   "status": "judging",
    "rewardSats": 10000,
-   "submissionCount": 79
+   "submissionCount": 80
   },
   {
    "id": "mxanieicca562106cdba",
    "title": "Propose a post-quantum pathway for Bitcoin: Legacy addresses (Pathways case lega",
-   "status": "open",
+   "status": "judging",
    "rewardSats": 10000,
-   "submissionCount": 74
+   "submissionCount": 75
   },
   {
    "id": "mxanibee5e465f9122e1",
    "title": "Propose a post-quantum pathway for Bitcoin: Migration and capacity (Pathways cas",
-   "status": "open",
+   "status": "judging",
    "rewardSats": 10000,
-   "submissionCount": 85
+   "submissionCount": 86
   },
   {
    "id": "mxani8di2c230ba3035e",
    "title": "Propose a post-quantum pathway for Bitcoin: Signature scheme and address type (P",
-   "status": "open",
+   "status": "judging",
    "rewardSats": 10000,
-   "submissionCount": 74
+   "submissionCount": 75
   }
  ],
- "lastRun": "2026-12-18T14:15:00.000Z"
+ "lastRun": "2026-12-18T18:57:17.000Z"
 }
