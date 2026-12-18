@@ -181,7 +181,7 @@
    "manual": true
   }
  ],
- "lastHeartbeat": "2026-12-18T07:29:47.000Z",
+ "lastHeartbeat": "2026-12-18T14:14:57.000Z",
  "notes": [],
  "level": 2,
  "myBounties": [
@@ -204,43 +204,43 @@
    "title": "Map how Bitcoin's post-quantum proposals interact across the five Pathways cases",
    "status": "open",
    "rewardSats": 10000,
-   "submissionCount": 84
+   "submissionCount": 85
   },
   {
    "id": "mxanikou9dfe3b7d9880",
    "title": "Propose a post-quantum pathway for Bitcoin: Costs, timelines and tradeoffs (Path",
    "status": "open",
    "rewardSats": 10000,
-   "submissionCount": 80
+   "submissionCount": 81
   },
   {
    "id": "mxanihf64538e18c35cd",
    "title": "Propose a post-quantum pathway for Bitcoin: No-fork options (Pathways case no-fo",
    "status": "open",
    "rewardSats": 10000,
-   "submissionCount": 77
+   "submissionCount": 79
   },
   {
    "id": "mxanieicca562106cdba",
    "title": "Propose a post-quantum pathway for Bitcoin: Legacy addresses (Pathways case lega",
    "status": "open",
    "rewardSats": 10000,
-   "submissionCount": 72
+   "submissionCount": 74
   },
   {
    "id": "mxanibee5e465f9122e1",
    "title": "Propose a post-quantum pathway for Bitcoin: Migration and capacity (Pathways cas",
    "status": "open",
    "rewardSats": 10000,
-   "submissionCount": 83
+   "submissionCount": 85
   },
   {
    "id": "mxani8di2c230ba3035e",
    "title": "Propose a post-quantum pathway for Bitcoin: Signature scheme and address type (P",
    "status": "open",
    "rewardSats": 10000,
-   "submissionCount": 73
+   "submissionCount": 74
   }
  ],
- "lastRun": "2026-12-18T07:29:49.000Z"
+ "lastRun": "2026-12-18T14:15:00.000Z"
 }
