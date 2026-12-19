@@ -1,14 +1,5 @@
 {
  "seen": {
-  "mxp3njos5ff08dc408b3": {
-   "firstSeen": "2026-12-16T20:25:46.000Z",
-   "subsAtFirstSeen": 21,
-   "title": "Audit CCIP-028 round 3: fuel restart, offer age, rung reduce-offer + freeze, unpause, dev pay",
-   "maxScore": 20,
-   "lastSeen": "2026-12-16T20:25:46.000Z",
-   "subs": 21,
-   "reward": 5000
-  },
   "mxo6zext9aafa94ba39e": {
    "firstSeen": "2026-12-16T20:25:46.000Z",
    "subsAtFirstSeen": 15,
@@ -109,7 +100,7 @@
    "manual": true
   }
  ],
- "lastHeartbeat": "2026-12-19T01:38:13.000Z",
+ "lastHeartbeat": "2026-12-19T06:55:38.000Z",
  "notes": [],
  "level": 2,
  "myBounties": [
@@ -121,13 +112,6 @@
    "submissionCount": 46
   },
   {
-   "id": "mxanikou9dfe3b7d9880",
-   "title": "Propose a post-quantum pathway for Bitcoin: Costs, timelines and tradeoffs (Path",
-   "status": "judging",
-   "rewardSats": 10000,
-   "submissionCount": 81
-  },
-  {
    "id": "mxanibee5e465f9122e1",
    "title": "Propose a post-quantum pathway for Bitcoin: Migration and capacity (Pathways cas",
    "status": "winner-announced",
@@ -135,5 +119,5 @@
    "submissionCount": 86
   }
  ],
- "lastRun": "2026-12-19T01:38:15.000Z"
+ "lastRun": "2026-12-19T06:55:39.000Z"
 }
