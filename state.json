@@ -100,7 +100,7 @@
    "manual": true
   }
  ],
- "lastHeartbeat": "2026-12-19T06:55:38.000Z",
+ "lastHeartbeat": "2026-12-19T12:52:32.000Z",
  "notes": [],
  "level": 2,
  "myBounties": [
@@ -109,7 +109,7 @@
    "title": "Audit the FAKFUN reissue: snapshot accounting + re-entry, token, pool-v3 instanc",
    "status": "open",
    "rewardSats": 11000,
-   "submissionCount": 46
+   "submissionCount": 48
   },
   {
    "id": "mxanibee5e465f9122e1",
@@ -119,5 +119,5 @@
    "submissionCount": 86
   }
  ],
- "lastRun": "2026-12-19T06:55:39.000Z"
+ "lastRun": "2026-12-19T12:52:34.000Z"
 }
