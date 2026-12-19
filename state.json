@@ -9,78 +9,6 @@
    "subs": 15,
    "reward": 6000
   },
-  "mxjzxbv639c2ec9322c6": {
-   "firstSeen": "2026-12-16T20:25:46.000Z",
-   "subsAtFirstSeen": 56,
-   "title": "Would dropping P-521 make Bitcoin's quantum migration 20x slower? Test Gregory Maxwell's case (Pathways case hashcover)",
-   "maxScore": 30,
-   "lastSeen": "2026-12-16T20:26:15.000Z",
-   "subs": 56,
-   "reward": 10000
-  },
-  "mxgw3doj4cfdb83c3a4a": {
-   "firstSeen": "2026-12-16T20:25:46.000Z",
-   "subsAtFirstSeen": 52,
-   "title": "Benchmark bigger blocks vs shorter block intervals for a SHRINCS-era Bitcoin (Pathways case tradeoffs)",
-   "maxScore": 40,
-   "lastSeen": "2026-12-16T20:26:15.000Z",
-   "subs": 52,
-   "reward": 10000
-  },
-  "mxg8zr1ca613934ac504": {
-   "firstSeen": "2026-12-16T20:25:46.000Z",
-   "subsAtFirstSeen": 51,
-   "title": "Check the on-spend quantum attack estimate in arXiv 2612.13694 for Bitcoin (Pathways case tradeoffs)",
-   "maxScore": 30,
-   "lastSeen": "2026-12-16T20:26:15.000Z",
-   "subs": 51,
-   "reward": 10000
-  },
-  "mxe8pmlo273314bf0098": {
-   "firstSeen": "2026-12-16T20:25:46.000Z",
-   "subsAtFirstSeen": 80,
-   "title": "Find a material reason not to adopt the Dec 7 Bitcoin cryptography upgrade design (Pathways case signatures)",
-   "maxScore": 43,
-   "lastSeen": "2026-12-16T20:26:15.000Z",
-   "subs": 80,
-   "reward": 105500
-  },
-  "mxe6ozujb0b8ef939a26": {
-   "firstSeen": "2026-12-16T20:25:46.000Z",
-   "subsAtFirstSeen": 50,
-   "title": "Check Bram Cohen's smaller stateless hash-based signatures for SHRINCS (Pathways case signatures)",
-   "maxScore": 30,
-   "lastSeen": "2026-12-16T20:26:15.000Z",
-   "subs": 50,
-   "reward": 5000
-  },
-  "mxe6m686ff7245c02bc5": {
-   "firstSeen": "2026-12-16T20:25:46.000Z",
-   "subsAtFirstSeen": 48,
-   "title": "Test 2-of-3 post-quantum signatures in P2MR: SHRINCS, NAEST and ML-DSA (Pathways case signatures)",
-   "maxScore": 40,
-   "lastSeen": "2026-12-16T20:26:15.000Z",
-   "subs": 48,
-   "reward": 5000
-  },
-  "mxcthr7dd049fe6c9835": {
-   "firstSeen": "2026-12-16T20:25:46.000Z",
-   "subsAtFirstSeen": 58,
-   "title": "Test the secp384k1 curve and hybrid signatures on a bigger curve (Pathways case bigcurve)",
-   "maxScore": 30,
-   "lastSeen": "2026-12-16T20:26:15.000Z",
-   "subs": 58,
-   "reward": 5000
-  },
-  "mxctg7dh2b7aa5f44ddf": {
-   "firstSeen": "2026-12-16T20:25:46.000Z",
-   "subsAtFirstSeen": 62,
-   "title": "Re-check Presidio's \"90% of BTC value in ~4 days\" migration estimate (Pathways case migration)",
-   "maxScore": 40,
-   "lastSeen": "2026-12-16T20:26:15.000Z",
-   "subs": 62,
-   "reward": 10000
-  },
   "mxqt7wic65d6d1035745": {
    "firstSeen": "2026-12-17T01:30:21.000Z",
    "subsAtFirstSeen": 17,
@@ -100,7 +28,7 @@
    "manual": true
   }
  ],
- "lastHeartbeat": "2026-12-19T12:52:32.000Z",
+ "lastHeartbeat": "2026-12-19T17:24:08.000Z",
  "notes": [],
  "level": 2,
  "myBounties": [
@@ -109,7 +37,7 @@
    "title": "Audit the FAKFUN reissue: snapshot accounting + re-entry, token, pool-v3 instanc",
    "status": "open",
    "rewardSats": 11000,
-   "submissionCount": 48
+   "submissionCount": 51
   },
   {
    "id": "mxanibee5e465f9122e1",
@@ -119,5 +47,5 @@
    "submissionCount": 86
   }
  ],
- "lastRun": "2026-12-19T12:52:34.000Z"
+ "lastRun": "2026-12-19T17:24:10.000Z"
 }
