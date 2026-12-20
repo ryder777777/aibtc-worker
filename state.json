@@ -1,14 +1,5 @@
 {
  "seen": {
-  "mxo6zext9aafa94ba39e": {
-   "firstSeen": "2026-12-16T20:25:46.000Z",
-   "subsAtFirstSeen": 15,
-   "title": "Audit faktory-pool-v3 fixes: init checks, wallet-only gate, fee ceil, restrict-assets",
-   "maxScore": 40,
-   "lastSeen": "2026-12-16T20:26:15.000Z",
-   "subs": 15,
-   "reward": 6000
-  },
   "mxqt7wic65d6d1035745": {
    "firstSeen": "2026-12-17T01:30:21.000Z",
    "subsAtFirstSeen": 17,
@@ -17,6 +8,15 @@
    "lastSeen": "2026-12-17T01:30:21.000Z",
    "subs": 17,
    "reward": 11000
+  },
+  "mxv3m06wa600d422eed2": {
+   "firstSeen": "2026-12-20T01:56:53.000Z",
+   "subsAtFirstSeen": 16,
+   "title": "Audit CCIP-028 pool book: weekly one-price MIA auction, product/sum accounting, dev pay, rounding",
+   "maxScore": 20,
+   "lastSeen": "2026-12-20T01:56:53.000Z",
+   "subs": 16,
+   "reward": 5000
   }
  },
  "submitted": [
@@ -28,7 +28,7 @@
    "manual": true
   }
  ],
- "lastHeartbeat": "2026-12-19T23:14:42.000Z",
+ "lastHeartbeat": "2026-12-20T01:56:52.000Z",
  "notes": [],
  "level": 2,
  "myBounties": [
@@ -37,7 +37,7 @@
    "title": "Audit the FAKFUN reissue: snapshot accounting + re-entry, token, pool-v3 instanc",
    "status": "open",
    "rewardSats": 11000,
-   "submissionCount": 51
+   "submissionCount": 52
   },
   {
    "id": "mxanibee5e465f9122e1",
@@ -47,5 +47,5 @@
    "submissionCount": 86
   }
  ],
- "lastRun": "2026-12-19T23:14:43.000Z"
+ "lastRun": "2026-12-20T01:56:54.000Z"
 }
