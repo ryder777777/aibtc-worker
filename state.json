@@ -1,14 +1,5 @@
 {
  "seen": {
-  "mxqt7wic65d6d1035745": {
-   "firstSeen": "2026-12-17T01:30:21.000Z",
-   "subsAtFirstSeen": 17,
-   "title": "Audit the FAKFUN reissue: snapshot accounting + re-entry, token, pool-v3 instance, single-sided contracts",
-   "maxScore": 60,
-   "lastSeen": "2026-12-17T01:30:21.000Z",
-   "subs": 17,
-   "reward": 11000
-  },
   "mxv3m06wa600d422eed2": {
    "firstSeen": "2026-12-20T01:56:53.000Z",
    "subsAtFirstSeen": 16,
@@ -28,17 +19,10 @@
    "manual": true
   }
  ],
- "lastHeartbeat": "2026-12-20T20:53:44.000Z",
+ "lastHeartbeat": "2026-12-21T00:00:21.000Z",
  "notes": [],
  "level": 2,
  "myBounties": [
-  {
-   "id": "mxqt7wic65d6d1035745",
-   "title": "Audit the FAKFUN reissue: snapshot accounting + re-entry, token, pool-v3 instanc",
-   "status": "open",
-   "rewardSats": 11000,
-   "submissionCount": 56
-  },
   {
    "id": "mxanibee5e465f9122e1",
    "title": "Propose a post-quantum pathway for Bitcoin: Migration and capacity (Pathways cas",
@@ -47,5 +31,5 @@
    "submissionCount": 86
   }
  ],
- "lastRun": "2026-12-20T20:53:45.000Z"
+ "lastRun": "2026-12-21T00:00:25.000Z"
 }
