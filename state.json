@@ -8,6 +8,15 @@
    "lastSeen": "2026-12-20T01:56:53.000Z",
    "subs": 16,
    "reward": 5000
+  },
+  "mxy6oap13dffc6d034e8": {
+   "firstSeen": "2026-12-22T09:31:28.000Z",
+   "subsAtFirstSeen": 15,
+   "title": "Final audit CCIP-028 (PR #14): stuck funds, exploits or errors in the MIA redemption book, dev pay, vault, activation",
+   "maxScore": 20,
+   "lastSeen": "2026-12-22T09:31:28.000Z",
+   "subs": 15,
+   "reward": 7000
   }
  },
  "submitted": [
@@ -19,7 +28,7 @@
    "manual": true
   }
  ],
- "lastHeartbeat": "2026-12-22T02:39:06.000Z",
+ "lastHeartbeat": "2026-12-22T09:31:28.000Z",
  "notes": [],
  "level": 2,
  "myBounties": [
@@ -31,7 +40,7 @@
    "submissionCount": 86
   }
  ],
- "lastRun": "2026-12-22T02:39:09.000Z",
+ "lastRun": "2026-12-22T09:31:29.000Z",
  "replied": {
   "msg_1797875396757_060333ea-bd9a-48b9-8b00-0131b234e30b": "2026-12-21T21:08:42.000Z"
  }
