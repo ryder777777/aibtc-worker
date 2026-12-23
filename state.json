@@ -1,15 +1,5 @@
 {
- "seen": {
-  "mxzflvv5c55ea4d1215c": {
-   "firstSeen": "2026-12-23T01:58:07.000Z",
-   "subsAtFirstSeen": 11,
-   "title": "Audit CCIP-028 PR #16: dust burn, clear pulls vault STX, dev address move (MIA redemption book)",
-   "maxScore": 24,
-   "lastSeen": "2026-12-23T01:58:07.000Z",
-   "subs": 11,
-   "reward": 5000
-  }
- },
+ "seen": {},
  "submitted": [
   {
    "bountyId": "mxqjnwp5cb9b3af30bf0",
@@ -19,7 +9,7 @@
    "manual": true
   }
  ],
- "lastHeartbeat": "2026-12-23T15:49:52.000Z",
+ "lastHeartbeat": "2026-12-23T20:56:16.000Z",
  "notes": [],
  "level": 2,
  "myBounties": [
@@ -31,7 +21,7 @@
    "submissionCount": 86
   }
  ],
- "lastRun": "2026-12-23T15:49:55.000Z",
+ "lastRun": "2026-12-23T20:56:18.000Z",
  "replied": {
   "msg_1797875396757_060333ea-bd9a-48b9-8b00-0131b234e30b": "2026-12-21T21:08:42.000Z"
  }
