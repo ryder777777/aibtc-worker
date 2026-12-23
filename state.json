@@ -1,14 +1,5 @@
 {
  "seen": {
-  "mxv3m06wa600d422eed2": {
-   "firstSeen": "2026-12-20T01:56:53.000Z",
-   "subsAtFirstSeen": 16,
-   "title": "Audit CCIP-028 pool book: weekly one-price MIA auction, product/sum accounting, dev pay, rounding",
-   "maxScore": 20,
-   "lastSeen": "2026-12-20T01:56:53.000Z",
-   "subs": 16,
-   "reward": 5000
-  },
   "mxzflvv5c55ea4d1215c": {
    "firstSeen": "2026-12-23T01:58:07.000Z",
    "subsAtFirstSeen": 11,
@@ -28,7 +19,7 @@
    "manual": true
   }
  ],
- "lastHeartbeat": "2026-12-23T01:58:06.000Z",
+ "lastHeartbeat": "2026-12-23T08:16:49.000Z",
  "notes": [],
  "level": 2,
  "myBounties": [
@@ -40,7 +31,7 @@
    "submissionCount": 86
   }
  ],
- "lastRun": "2026-12-23T01:58:08.000Z",
+ "lastRun": "2026-12-23T08:16:51.000Z",
  "replied": {
   "msg_1797875396757_060333ea-bd9a-48b9-8b00-0131b234e30b": "2026-12-21T21:08:42.000Z"
  }
