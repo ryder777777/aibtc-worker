@@ -1,5 +1,15 @@
 {
- "seen": {},
+ "seen": {
+  "my2hram9103ca3a1cdbd": {
+   "firstSeen": "2026-12-25T06:41:19.000Z",
+   "subsAtFirstSeen": 19,
+   "title": "Audit the fak.fun launch v3 (token-only params, canonical hashes)",
+   "maxScore": 20,
+   "lastSeen": "2026-12-25T06:41:19.000Z",
+   "subs": 19,
+   "reward": 11000
+  }
+ },
  "submitted": [
   {
    "bountyId": "mxqjnwp5cb9b3af30bf0",
@@ -9,7 +19,7 @@
    "manual": true
   }
  ],
- "lastHeartbeat": "2026-12-25T00:27:09.000Z",
+ "lastHeartbeat": "2026-12-25T06:41:17.000Z",
  "notes": [],
  "level": 2,
  "myBounties": [
@@ -21,7 +31,7 @@
    "submissionCount": 86
   }
  ],
- "lastRun": "2026-12-25T00:27:11.000Z",
+ "lastRun": "2026-12-25T06:41:19.000Z",
  "replied": {
   "msg_1797875396757_060333ea-bd9a-48b9-8b00-0131b234e30b": "2026-12-21T21:08:42.000Z"
  }
