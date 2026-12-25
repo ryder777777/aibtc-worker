@@ -19,19 +19,11 @@
    "manual": true
   }
  ],
- "lastHeartbeat": "2026-12-25T14:20:10.000Z",
+ "lastHeartbeat": "2026-12-25T19:57:25.000Z",
  "notes": [],
  "level": 2,
- "myBounties": [
-  {
-   "id": "mxanibee5e465f9122e1",
-   "title": "Propose a post-quantum pathway for Bitcoin: Migration and capacity (Pathways cas",
-   "status": "winner-announced",
-   "rewardSats": 10000,
-   "submissionCount": 86
-  }
- ],
- "lastRun": "2026-12-25T14:20:12.000Z",
+ "myBounties": [],
+ "lastRun": "2026-12-25T19:57:27.000Z",
  "replied": {
   "msg_1797875396757_060333ea-bd9a-48b9-8b00-0131b234e30b": "2026-12-21T21:08:42.000Z"
  }
